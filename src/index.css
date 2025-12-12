@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap');
+
+:root {
+  --color-primary: #0077B6;
+  --color-accent: #FCA311;
+  
+  --color-btn: var(--color-primary);
+  --color-btn-hover: #0096C7;
+  --btn-text-primary: white;
+  
+  --bg-color: #F8F9FA;
+  --bg-color2: #FFFFFF;
+  --navbar-color: #FFFFFF;
+  
+  --text-dark: #212529;
+  --text-soft: #6c757d;
+
+  --font-regular: 'Poppins-Regular';
+  --font-bold: 'Poppins-Bold';
+  --font-semibold: 'Poppins-SemiBold';
+  --font-medium: 'Poppins-Medium';
+  --font-medium-italic: 'Poppins-MediumItalic';
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-color); 
+  color: var(--text-dark); 
+  margin: 0;
+}
+
+.auth-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-color);
+  padding: 2rem;
+}
+
+.login-box {
+  display: flex;
+  width: 100%;
+  max-width: 70rem;
+  height: 50rem;
+  
+  background-color: var(--bg-color2);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.auth-intro-column {
+  width: 45%; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem;
+  background-color: var(--color-primary); 
+  color: var(--btn-text-primary); 
+  text-align: center
+}
+
+.auth-form-column {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem;
+  background-color: var(--bg-color2); 
+}
+
+.auth-form-wrapper {
+  max-width: 28rem;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* ------------------------------------------------------------------
+   ILLUSTRATION HOVER EFFECT
+   ------------------------------------------------------------------ */
+.illustration-wrapper {
+  transition: transform 0.4s ease-out;
+}
+
+.illustration-wrapper:hover {
+  transform: translateY(-8px) scale(1.03);
+}
+
+
+/* ------------------------------------------------------------------
+   GOOGLE BUTTON
+   ------------------------------------------------------------------ */
+.google-button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: var(--color-btn); 
+  color: var(--btn-text-primary); 
+  font-weight: 500;
+  border-radius: 0.5rem; 
+  border: 1px solid var(--color-btn); 
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out, background-color 0.2s;
+}
+
+.google-button:hover {
+  background-color: var(--color-btn-hover); 
+  transform: translateY(-2px); 
+  box-shadow: 0 6px 15px 0 rgba(0, 0, 0, 0.25); 
+}
+
+.google-button img {
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------------
+   HELPER STYLES
+   ------------------------------------------------------------------ */
+
+.top-bar {
+  background-color: var(--navbar-color);
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.top-bar button {
+  padding: 0.5rem 1rem;
+  background-color: #f0f0f0;
+  color: var(--text-dark);
+  border-radius: 0.25rem;
+  transition: background-color 0.2s;
+}
+.top-bar button:hover {
+  background-color: #e0e0e0;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(252, 163, 17, 0.5);
+}
+
+.user-avatar {
+  background-color: var(--color-primary);
+  color: var(--btn-text-primary); 
+  border: 2px solid var(--color-accent);
+}
+
+.center-text {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-dark);
+}
+
+.projects-screen {
+  padding: 3rem;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.create-project-btn {
+  background: var(--color-primary);
+  color: white;
+  padding: 0.7rem 1.3rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.create-project-btn:hover {
+  background: var(--color-btn-hover);
+}
+
+.projects-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  padding: 1.5rem;
+  background: var(--bg-color2);
+  border-radius: 0.7rem;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+}
+
+.no-projects {
+  text-align: center;
+  margin-top: 4rem;
+}

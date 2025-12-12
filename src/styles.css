@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f3f3f3;
+}
+
+.auth-container {
+  width: 300px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.top-bar {
+  background: #222;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.kanban-container {
+  padding: 20px;
+}
+
+.kanban-column {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.task-card {
+  background: #eaeaea;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
